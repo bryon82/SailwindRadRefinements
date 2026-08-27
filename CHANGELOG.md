@@ -2,11 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.10.0] - 2026-08-27
+
+### Added
+- A configurable multiplier of how much to reduce the running water consumption rate.
+- A configurable multiplier of how much to reduce the fast swimming food and water consumption rate.
+- A configurable multiplier of how much to reduce the bilge pump operation food and water consumption rate.
+
 ## [v1.9.0] - 2026-08-21
 
 ### Added
 - The ability to row continually instead of having to click each time you want to row.
-- A configurable multiplier of how much to reduce the food and water consumption when rowing.
+- A configurable multiplier of how much to reduce the rowing food and water consumption rate.
 
 ### Fixed
 - Removed the sculling oar testing code which was affecting the regular oar.

@@ -84,6 +84,7 @@
     <Compile Include="Patches\MapPatches.cs" />
     <Compile Include="Patches\OarPatches.cs" />
     <Compile Include="Patches\PipePatches.cs" />
+    <Compile Include="Patches\PlayerNeedsPatches.cs" />
     <Compile Include="Scripts\ReadingText.cs" />
     <Compile Include="Utilities\Crate.cs" />
     <Compile Include="Scripts\BulkEconomyUI.cs" />

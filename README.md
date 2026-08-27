@@ -45,7 +45,10 @@ QOL refinements for Sailwind.
 * Smoke the pipe with one activate click/press instead of holding it down. Will continue to smoke until another activate click/press or the bowl is empty. Default disabled.
 * Potency adjustment for blue tobacco.
 * The ability to row continually instead of having to click each time you want to row.
-* A configurable multiplier of how much to reduce the food and water consumption when rowing.
+* A configurable multiplier of how much to reduce the rowing food and water consumption rate.
+* A configurable multiplier of how much to reduce the running water consumption rate.
+* A configurable multiplier of how much to reduce the fast swimming food and water consumption rate.
+* A configurable multiplier of how much to reduce the bilge pump operation food and water consumption rate.
 
 ## Configurable
 

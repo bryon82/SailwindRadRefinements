@@ -81,6 +81,9 @@ namespace RadRefinements
         internal static ConfigEntry<int> bluePotencyMult;
         internal static ConfigEntry<bool> continualRow;
         internal static ConfigEntry<float> rowingNeedsMult;
+        internal static ConfigEntry<float> runningNeedsMult;
+        internal static ConfigEntry<float> fastSwimmingNeedsMult;
+        internal static ConfigEntry<float> bilgePumpNeedsMult;
 
         internal static void InitializeConfigs()
         {
@@ -426,8 +429,34 @@ namespace RadRefinements
                 "Rowing needs reduction",
                 0f,
                 new ConfigDescription(
-                    "The multiplier for how much to reduce the food and water consumption while rowing.",
+                    "The multiplier for how much to reduce food and water consumption while rowing.",
                     new AcceptableValueRange<float>(0f, 1f)));
+            runningNeedsMult = config.Bind(
+                "Other Settings",
+                "Running needs reduction",
+                0f,
+                new ConfigDescription(
+                    "The multiplier for how much to reduce water consumption while running.",
+                    new AcceptableValueRange<float>(0f, 1f)));
+            runningNeedsMult.SettingChanged += PlayerNeedsPatches.MovementNeedsPatches.UpdateMovementNeeds;
+
+            fastSwimmingNeedsMult = config.Bind(
+                "Other Settings",
+                "Fast swimming needs reduction",
+                0f,
+                new ConfigDescription(
+                    "The multiplier for how much to reduce food and water consumption while swimming fast.",
+                    new AcceptableValueRange<float>(0f, 1f)));
+            fastSwimmingNeedsMult.SettingChanged += PlayerNeedsPatches.MovementNeedsPatches.UpdateMovementNeeds;
+
+            bilgePumpNeedsMult = config.Bind(
+                "Other Settings",
+                "Bilge pump needs reduction",
+                0f,
+                new ConfigDescription(
+                    "The multiplier for how much to reduce the food and water consumption while using the bilge pump.",
+                    new AcceptableValueRange<float>(0f, 1f)));
+
         }
     }
 }
