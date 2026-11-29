@@ -88,10 +88,7 @@
     <Compile Include="Scripts\ReadingText.cs" />
     <Compile Include="Utilities\Crate.cs" />
     <Compile Include="Scripts\BulkEconomyUI.cs" />
-    <Compile Include="Scripts\KnifeWood.cs" />
-    <Compile Include="Scripts\KnifeWoodCollider.cs" />
     <Compile Include="Utilities\InstrumentType.cs" />
-    <Compile Include="Utilities\Knife.cs" />
     <Compile Include="Utilities\QuickSlots.cs" />
     <Compile Include="Scripts\SwapSlot.cs" />
     <Compile Include="Utilities\ViewMap.cs" />

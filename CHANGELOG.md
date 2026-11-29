@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.11.0] - 2026-11-28
+
+### Removed
+- Knife's ability to cut crates and barrels into firewood as base game has added a hachet which does the same. 
+
 ## [v1.10.0] - 2026-08-27
 
 ### Added
